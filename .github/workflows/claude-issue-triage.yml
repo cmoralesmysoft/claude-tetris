@@ -51,6 +51,9 @@ jobs:
             1. Clasifica el issue (type, area, priority, accessibility).
             2. Revisa el código (index.html, style.css, game.js) para localizar la causa probable.
             3. Redacta un diagnóstico en español que sirva de base para implementar la solución.
+               Todo el texto de los campos (summary, root_cause, proposed_solution, etc.) debe estar
+               en Markdown que GitHub renderice correctamente: usa `código` para nombres de archivos,
+               funciones y variables, y bloques de código con lenguaje indicado (```js) cuando aporten.
 
             No modifiques archivos ni hagas commits. Responde solo con el JSON del esquema pedido.
           claude_args: |
